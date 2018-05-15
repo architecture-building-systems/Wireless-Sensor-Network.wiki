@@ -1,1 +1,3 @@
 Welcome to the Wireless-Sensor-Network wiki!
+
+More coming soon...
