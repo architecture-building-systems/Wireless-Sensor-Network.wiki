@@ -6,7 +6,7 @@ The following tables lists most of the tools we use. It as a documentation and n
 | Vacuum tweezers   | CHF 88.16   | https://www.conrad.ch/de/saugpipette-1-st-189227-inkl-2-nadeln-189227.html |
 | Reflow oven       | €440        | https://de.beta-layout.com/elektronik-shop/order_product_details.html?p=624 |
 | Soldering iron    | £265        | http://uk.farnell.com/weller/wsm-1-uk-eu/soldering-station-40w-230v-euro/dp/2629124 |
-| SparFUn Xbee Explorer USB | $24.95 | https://www.sparkfun.com/products/11812|
+| SparFun Xbee Explorer USB | $24.95 | https://www.sparkfun.com/products/11812|
 
 | Consumables       | Price       | Source  |
 | :---------------- | :---------- | :------ |
