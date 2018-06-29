@@ -8,6 +8,9 @@ The development, manufacturing and operation of the wireless sensor network requ
 * [Adafruit](https://learn.adafruit.com/smt-manufacturing)
 * [Sparkfun](https://www.sparkfun.com/tutorials/59)
 
+### Electronics product development
+* [Adafruit/Digi-Key: Maker to Market](https://www.youtube.com/playlist?list=PLjF7R1fz_OOWJbMxQ3Pj4EKufAbbfO6RZ)
+
 ### Eagle CAD
 * [Sparkfun](http://sfe.io/t107)
 * [Make Your Own PCBs With EAGLE: From Schematic Designs To Finished Boards by Simon Monk and Duncan Amos](http://simonmonk.org/eagle2/)
