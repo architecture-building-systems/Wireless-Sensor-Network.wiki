@@ -1,5 +1,8 @@
 The development, manufacturing and operation of the wireless sensor network requires a wide skill set. There is a plethora of tutorials available online. Below we listed a few of our favorites.
 
+### Open Source Hardware
+* [Building Open Source Hardware - DIY Manufacturing for Hackers and Makers by Alicia Gibb](https://www.pearson.com/us/higher-education/program/Gibb-Building-Open-Source-Hardware-DIY-Manufacturing-for-Hackers-and-Makers/PGM76377.html) ([free sample](http://ptgmedia.pearsoncmg.com/images/9780321906045/samplepages/9780321906045.pdf))
+
 ### Through-hole soldering
 * [Sparkfun](http://sfe.io/t5)
 * [Adafruit](https://learn.adafruit.com/collins-lab-soldering) 
