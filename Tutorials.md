@@ -2,6 +2,7 @@ The development, manufacturing and operation of the wireless sensor network requ
 
 ### Open Source Hardware
 * [Building Open Source Hardware - DIY Manufacturing for Hackers and Makers by Alicia Gibb](https://www.pearson.com/us/higher-education/program/Gibb-Building-Open-Source-Hardware-DIY-Manufacturing-for-Hackers-and-Makers/PGM76377.html) ([free sample](http://ptgmedia.pearsoncmg.com/images/9780321906045/samplepages/9780321906045.pdf))
+* [Open-Source Lab - How to Build Your Own Hardware and Reduce Research Costs by Joshua Pearce](https://www.elsevier.com/books/open-source-lab/pearce/978-0-12-410462-4)
 
 ### Through-hole soldering
 * [Sparkfun](http://sfe.io/t5)
