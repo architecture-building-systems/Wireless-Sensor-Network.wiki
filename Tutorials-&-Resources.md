@@ -32,6 +32,7 @@ The development, manufacturing and operation of the wireless sensor network requ
 * [Arduino](https://www.arduino.cc/en/Hacking/Programmer)
 
 ### XBee
+* [Building Wireless Sensor Networks Using Arduino by Matthijs Kooijman](https://www.packtpub.com/hardware-and-creative/building-wireless-sensor-networks-using-arduino)
 * [Sparkfun - Tutorial](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu)
 * [Sparkfun - Hardware Guide](https://www.sparkfun.com/pages/xbee_guide)
 
