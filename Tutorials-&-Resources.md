@@ -37,10 +37,10 @@ The development, manufacturing and operation of the wireless sensor network requ
 * [Sparkfun - Hardware Guide](https://www.sparkfun.com/pages/xbee_guide)
 
 ### PHP
-* [W3Schools](https://www.w3schools.com/pHP/default.asp)
+* [W3Schools - PHP 5 Tutorial](https://www.w3schools.com/pHP/default.asp)
 
 ### HTML
-* [W3Schools](https://www.w3schools.com/html/)
+* [W3Schools - HTML5 Tutorial](https://www.w3schools.com/html/)
 
 ### MySQL
-* [W3Schools](https://www.w3schools.com/pHP/php_mysql_intro.asp)
+* [W3Schools - PHP MySQL Database](https://www.w3schools.com/pHP/php_mysql_intro.asp)
