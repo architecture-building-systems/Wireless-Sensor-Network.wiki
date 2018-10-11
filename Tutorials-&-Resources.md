@@ -44,3 +44,7 @@ The development, manufacturing and operation of the wireless sensor network requ
 
 ### MySQL
 * [W3Schools - PHP MySQL Database](https://www.w3schools.com/pHP/php_mysql_intro.asp)
+
+### AJAX
+* [W3Schools - AJAX](https://www.w3schools.com/xml/ajax_intro.asp)
+
