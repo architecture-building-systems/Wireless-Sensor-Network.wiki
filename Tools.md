@@ -1,4 +1,4 @@
-The following tables lists most of the tools we use. It as a documentation and not as a recommendation.
+The following tables lists most of the tools we use. It is meant as a documentation and not necessarily as a recommendation.
 
 | Tool              | Price       | Source  |
 | :---------------- | :---------- | :------ |
@@ -7,6 +7,7 @@ The following tables lists most of the tools we use. It as a documentation and n
 | Reflow oven       | €440        | https://de.beta-layout.com/elektronik-shop/order_product_details.html?p=624 |
 | Soldering iron    | £265        | http://uk.farnell.com/weller/wsm-1-uk-eu/soldering-station-40w-230v-euro/dp/2629124 |
 | SparFun Xbee Explorer USB | $24.95 | https://www.sparkfun.com/products/11812|
+| Ultimaker 2+ | €1895 | https://ultimaker.com/en/products/ultimaker-2-plus|
 
 | Consumables       | Price       | Source  |
 | :---------------- | :---------- | :------ |
