@@ -16,10 +16,8 @@
           <li>[[Loading firmware|Loading firmware]]
             <ul>
               <li>[[Program XBee|Program XBee]]</li>
-              <li>[[Program main module|Program main module]]</li>
-              <li>[[Program sensor modules|Program sensor modules]]</li>
+              <li>[[Program main module and sensor modules|Program main module and sensor modules]]</li>
               <li>[[Program Gateway|Program Gateway]]</li>
-              <li>[[Program XBee|Program XBee]]</li>
             </ul>
           </li>
           <li>[[Sensor kit deployment|Sensor kit deployment]]</li>
