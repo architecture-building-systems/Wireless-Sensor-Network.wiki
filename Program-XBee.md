@@ -7,9 +7,9 @@
 - Select the XBee you want to program in the left-hand side panel
 - Click on «Profile» -> Load configuration file
 - Choose the appropriate XBee configuration file from the repository
-  - [XBee configuration file for the gateway](../../tree/master/Sensor_Node/Xbee_Profiles)
-  - [XBee configuration file for the main module](../../tree/master/Gateway/XBee_Profiles)
-  - [XBee configuration file for the router node](../../tree/master/Router_Node/XBee_Profiles/)
+  - [XBee configuration file for the gateway](../tree/master/Sensor_Node/Xbee_Profiles)
+  - [XBee configuration file for the main module](../tree/master/Gateway/XBee_Profiles)
+  - [XBee configuration file for the router node](../tree/master/Router_Node/XBee_Profiles/)
 # Debugging XBee network
 - Connect coordinator with SparkFun Explorer USB board to the computer.
 - Open the XBee module in X-CTU.
