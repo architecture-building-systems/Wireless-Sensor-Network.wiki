@@ -37,8 +37,8 @@ We recommend using a web hosting service. However, for testing purposes, a web s
   - Create a new folder called &quot;wsn&quot; in the directory &quot;C:\xampp\htdocs&quot;
   - Copy the content from «Web\_Server\PHP» from the repository to &quot;C:\xampp\htdocs\wsn&quot;
   - Open the script «C:\xampp\htdocs\wsn\config.php» in a text editor.
-  - Add the name of the database. ($db\_name = &#39;&#39; &#39;&#39;)
-  - Add the password for the database user ($db\_password = &#39;&#39; &#39;&#39;)
+  - Add the name of the database. ($db\_name = &#39;&#39; &#39;&#39;;)
+  - Add the password for the database user ($db\_password = &#39;&#39; &#39;&#39;;)
   - Add the an e-mail address of the admin  ($e\_mail\_address\_admin = &quot;&quot;;)
   - Go to «http://127.0.0.1/vis/isituprightnow\_v4.php»
     - You should now see a table, with red cells. This means that the web server setup is working. However, there is no recent data in the database.
