@@ -4,7 +4,7 @@
       <li>[[Instructions|Instructions]]
         <ul>
           <li>[[Setup Web Server and MySQL Database|Setup Web Server and MySQL Database]]</li>
-          <li>[[Hardware Assembly|Hardware Assembly]]
+          <li> Hardware Assembly
             <ul>
               <li>[[PCB assembly|PCB assembly]]</li>
               <li>[[Gateway assembly|Gateway assembly]]</li>
@@ -13,7 +13,7 @@
               <li>[[Sensor node assembly|Sensor node assembly]]</li>
             </ul>
           </li>
-          <li>[[Loading firmware|Loading firmware]]
+          <li>Loading firmware
             <ul>
               <li>[[Program XBee|Program XBee]]</li>
               <li>[[Program main module and sensor modules|Program main module and sensor modules]]</li>
