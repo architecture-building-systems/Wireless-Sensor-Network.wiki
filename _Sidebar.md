@@ -1,13 +1,13 @@
 <ul>
-  <li>Home
+  <li>[[Home|Home]]
     <ul>
-      <li>Instructions
+      <li>[[Instructions|]]
         <ul>
-          <li>Setup Web Server and MySQL Database</li>
+          <li>[[Setup Web Server and MySQL Database|Setup Web Server and MySQL Database]]</li>
         </ul>
       </li>
-      <li>Tools</li>
-      <li>Tutorials & Resources</li>
+      <li>[[Tools|Tools]]</li>
+      <li>[[Tutorials & Resources|Tutorials & Resources]]</li>
     </ul>
   </li>
 </ul>
