@@ -5,7 +5,7 @@
 - Click «Next»
 - Click «Add selected devices»
 - Select the XBee you want to program in the left hand side panel
-- Click on «Profile» -\&gt; Load configuration file
+- Click on «Profile» -> Load configuration file
 - Choose the appropriate Xbee configuration file from the repository
 # Debugging XBee network
   - Connect coordinator with SparkFun Explorer USB board to computer.
