@@ -11,7 +11,6 @@
               <li>[[Router node assembly|Router node assembly]]</li>
               <li>[[3D printing of housings|3D printing of housings]]</li>
               <li>[[Sensor node assembly|Sensor node assembly]]</li>
-              <li>[[|]]</li>
             </ul>
           </li>
           <li>[[Loading firmware|Loading firmware]]
