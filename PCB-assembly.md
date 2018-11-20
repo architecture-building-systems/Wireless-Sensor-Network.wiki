@@ -1,4 +1,4 @@
-These instructions apply to all custom PCBs of this sensor network. For tutorials check out our [[Tutorials and Resources page|Tutorials and Resources]]
+These instructions apply to all custom PCBs of this sensor network. For tutorials check out our [[Tutorials and Resources page|Tutorials and Resources#PCB Manufacturing]]
 - Order all components from BOM
 - Order PCBs and stencil
 - Print Eagle board layout enlarged
