@@ -1,0 +1,2 @@
+- Solder power supply to SparkFun Xbee Explorer board
+- Plug XBee into XBee Explorer board
