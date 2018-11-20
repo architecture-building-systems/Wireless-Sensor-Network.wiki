@@ -15,7 +15,7 @@
   - End device numbers follow the number of coordinators, e.g. 101, 102, 103, etc. these end devices belong to the coordinator 100. The Xbee profile for the end device nr. 101 is named «Endnode_E1xx.xml». XBees programmed as end devices are used for the main modules
   - Router nodes start from 80, e.g. 180, 181, 182, etc. the router nodes belong to the coordinator 100. The XBee profile for router node nr. 180 is named «Router_R180x.xml». XBee programmed as routers are used for the router nodes.
 # Debugging XBee network
-- Connect coordinator with SparkFun Explorer USB board to the computer.
+- Connect XBee module programmed as coordinator to the computer using the SparkFun Explorer USB board.
 - Open the XBee module in X-CTU.
 - In the top right corner of the X-CTU window, click on the mesh network button.
 - Click on «Scan».
