@@ -1,0 +1,4 @@
+- Plug Feather 32u4 FONA in custom PCB
+- Plug in XBee module in custom PCB
+- Connect the GSM-Antenna to the Feather 32u4 FONA board
+- Connect the battery to the Feather 32u4 FONA board
