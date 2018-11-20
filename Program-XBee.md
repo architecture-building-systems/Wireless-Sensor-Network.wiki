@@ -7,7 +7,7 @@
 - Select the XBee you want to program in the left hand side panel
 - Click on «Profile» -\&gt; Load configuration file
 - Choose the appropriate Xbee configuration file from the repository
-- Debugging XBee network
+# Debugging XBee network
   - Connect coordinator with SparkFun Explorer USB board to computer.
   - Open the Xbee module in X-CTU.
   - In the top right corner of the X-CTU window, click on the mesh network button.
