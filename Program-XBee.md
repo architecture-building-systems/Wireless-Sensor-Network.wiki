@@ -1,4 +1,4 @@
-- Install X-CTU from digi.com
+- Install X-CTU from [[digi.com|https://www.digi.com/products/xbee-rf-solutions/xctu-software/xctu]]
 - Connect SparkFun XBee Explorer USB board
 - Click on «Discover devices»
 - Select the Serial Port of the XBee Explorer USB board
