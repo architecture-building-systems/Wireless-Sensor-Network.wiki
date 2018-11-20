@@ -7,7 +7,7 @@
         </ul>
       </li>
       <li>[[Tools|Tools]]</li>
-      <li>[[Tutorials & Resources|Tutorials & Resources]]</li>
+      <li>[[Tutorials and Resources|Tutorials and Resources]]</li>
     </ul>
   </li>
 </ul>
