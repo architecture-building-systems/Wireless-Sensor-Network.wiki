@@ -1,15 +1,18 @@
 - Install X-CTU from digi.com
-- Connect SparkFun XBEE Explorer USB board
+- Connect SparkFun XBee Explorer USB board
 - Click on «Discover devices»
 - Select the Serial Port of the XBee Explorer USB board
 - Click «Next»
 - Click «Add selected devices»
-- Select the XBee you want to program in the left hand side panel
+- Select the XBee you want to program in the left-hand side panel
 - Click on «Profile» -> Load configuration file
-- Choose the appropriate Xbee configuration file from the repository
+- Choose the appropriate XBee configuration file from the repository
+  - [XBee configuration file for the gateway](../../tree/master/Sensor_Node/Xbee_Profiles)
+  - [XBee configuration file for the main module](../../tree/master/Gateway/XBee_Profiles)
+  - [XBee configuration file for the router node](../../tree/master/Router_Node/XBee_Profiles/)
 # Debugging XBee network
-  - Connect coordinator with SparkFun Explorer USB board to computer.
-  - Open the Xbee module in X-CTU.
-  - In the top right corner of the X-CTU window, click on the mesh network button.
-  - Click on «Scan».
-  - All XBee modules connected to the coordinator will show up.
+- Connect coordinator with SparkFun Explorer USB board to the computer.
+- Open the XBee module in X-CTU.
+- In the top right corner of the X-CTU window, click on the mesh network button.
+- Click on «Scan».
+- All XBee modules connected to the coordinator will show up.
