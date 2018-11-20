@@ -21,7 +21,6 @@
               <li>[[Program sensor modules|Program sensor modules]]</li>
               <li>[[Program Gateway|Program Gateway]]</li>
               <li>[[Program XBee|Program XBee]]</li>
-              <li>[[|]]</li>
             </ul>
           </li>
           <li>[[Sensor kit deployment|Sensor kit deployment]]</li>
