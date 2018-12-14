@@ -11,6 +11,7 @@
               <li>[[Router node assembly|Router node assembly]]</li>
               <li>[[3D printing of housings|3D printing of housings]]</li>
               <li>[[Sensor node assembly|Sensor node assembly]]</li>
+              <li>[[Tools for hardware development and manufacturing|Tools for hardware development and manufacturing]]</li>
             </ul>
           </li>
           <li>Loading firmware
@@ -23,7 +24,6 @@
           <li>[[Sensor kit deployment|Sensor kit deployment]]</li>
         </ul>
       </li>
-      <li>[[Tools|Tools]]</li>
       <li>[[Tutorials and Resources|Tutorials and Resources]]</li>
     </ul>
   </li>
