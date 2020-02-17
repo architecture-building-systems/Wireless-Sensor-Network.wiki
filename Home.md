@@ -59,4 +59,5 @@ Due to reliability issues, a second version of the gateway developed. It feature
 A router node consists of an XBee-radio module and a SparkFun XBee Explorer Regulated board. The router node is powered by a wall adapter power supply. It always needs to be powered on.
 
 ## Publications
+ * [Wireless sensor network for estimating building performance](https://www.sciencedirect.com/science/article/pii/S0926580519307472)
  * [An easily-deployable wireless sensor network for building energy performance assessment](https://www.sciencedirect.com/science/article/pii/S1876610217329077)
