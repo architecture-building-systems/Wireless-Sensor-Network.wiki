@@ -1,5 +1,8 @@
 <h1> A/S-WSN </h1>
  <h3>[[Home|Home]] </h3>
+  <ul>
+    <li>[[Sensor Node|Sensor Node]]</li>
+  </ul>
  <h3>[[Instructions|Instructions]] </h3>
   [[Setup Web Server and MySQL Database|Setup Web Server and MySQL Database]]</li>
  <h3> Hardware Assembly </h3>
