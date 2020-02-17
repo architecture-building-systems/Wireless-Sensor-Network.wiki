@@ -6,7 +6,7 @@ The WSN is intended to be deployed in residential buildings to collect sensor da
 
 ## Structure of the WSN
 [[https://github.com/architecture-building-systems/Wireless-Sensor-Network/blob/master/Miscellaneous/Images/Sensor_Kit_1.jpg]] 
-Sensor-Kit: (from left to right) two sensor nodes, gateway and router node
+Sensor-Kit: (from left to right) gateway, router node, and sensor node
 
 The WSN has a modular structure. The main components are the following:
 * Gateway
