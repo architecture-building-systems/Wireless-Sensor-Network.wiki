@@ -1,7 +1,8 @@
-<h1>[[Home|Home]] </h1>
- <h1>[[Instructions|Instructions]] </h1>
+<h1> A/S-WSN </h1>
+ <h3>[[Home|Home]] </h3>
+ <h3>[[Instructions|Instructions]] </h3>
   [[Setup Web Server and MySQL Database|Setup Web Server and MySQL Database]]</li>
- <h1> Hardware Assembly </h1>
+ <h3> Hardware Assembly </h3>
   <ul>
     <li>[[PCB assembly|PCB assembly]]</li>
     <li>[[Gateway assembly|Gateway assembly]]</li>
@@ -10,11 +11,11 @@
     <li>[[Sensor node assembly|Sensor node assembly]]</li>
     <li>[[Tools for hardware development and manufacturing|Tools for hardware development and manufacturing]]</li>
   </ul>
- <h1>Loading firmware </h1>
+ <h3>Loading firmware </h3>
   <ul>
     <li>[[Program XBee|Program XBee]]</li>
     <li>[[Program main module and sensor modules|Program main module and sensor modules]]</li>
     <li>[[Program Gateway|Program Gateway]]</li>
   </ul>
- <h1>[[Sensor kit deployment|Sensor kit deployment]]</h1>
- <h1>[[Tutorials and Resources|Tutorials and Resources]]</h1>
+ <h3>[[Sensor kit deployment|Sensor kit deployment]]</h3>
+ <h3>[[Tutorials and Resources|Tutorials and Resources]]</h3>
