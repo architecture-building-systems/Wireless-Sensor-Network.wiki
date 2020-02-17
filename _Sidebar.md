@@ -7,7 +7,9 @@
     <li>[[Router Node|Router Node]]</li>
   </ul>
  <h3>[[Instructions|Instructions]] </h3>
-  [[Setup Web Server and MySQL Database|Setup Web Server and MySQL Database]]</li>
+  <ul>
+    <li>[[Setup Web Server|Setup Web Server and MySQL Database]]</li>
+  </ul>
  <h3> Hardware Assembly </h3>
   <ul>
     <li>[[PCB assembly|PCB assembly]]</li>
