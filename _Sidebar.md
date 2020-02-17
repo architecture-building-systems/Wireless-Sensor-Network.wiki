@@ -2,6 +2,8 @@
  <h3>[[Home|Home]] </h3>
   <ul>
     <li>[[Sensor Node|Sensor Node]]</li>
+    <li>[[Gateway|Gateway]]</li>
+    <li>[[Router Node|Router Node]]</li>
   </ul>
  <h3>[[Instructions|Instructions]] </h3>
   [[Setup Web Server and MySQL Database|Setup Web Server and MySQL Database]]</li>
