@@ -39,7 +39,7 @@ The tasks of the main module are:
 
 #### Sensor Module
 The sensor module interfaces the actual sensor(s). Each sensor or sensor configuration needs its own sensor module design.
-The following sensor modules are available:
+The following sensor modules are currently available:
 * Temperature and Humidity (SHT31)
 * Luminosity (TSL2561)
 * Pulse
