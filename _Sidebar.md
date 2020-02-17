@@ -5,7 +5,7 @@
     <li>[[Gateway|Gateway]]</li>
     <li>[[Router Node|Router Node]]</li>
   </ul>
- <h3>Instructions </h3>
+ <h3>Web Server</h3>
   <ul>
     <li>[[Setup Web Server|Setup Web Server and MySQL Database]]</li>
   </ul>
