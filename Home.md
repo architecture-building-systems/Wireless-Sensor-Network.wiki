@@ -8,3 +8,6 @@ All needed instructions should be contained in this wiki. However, the current i
 The following publications feature the WSN from this repository:
  * [Wireless sensor network for estimating building performance](https://www.sciencedirect.com/science/article/pii/S0926580519307472)
  * [An easily-deployable wireless sensor network for building energy performance assessment](https://www.sciencedirect.com/science/article/pii/S1876610217329077)
+
+Insights into the development and deployment of the WSN can be seen here: 
+ * [Hackaday.io Project Blog](https://hackaday.io/project/120280-senseation)
