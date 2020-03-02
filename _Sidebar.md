@@ -26,4 +26,4 @@
   </ul>
  <h3>[[Sensor kit deployment|Sensor kit deployment]]</h3>
  <h3>[[Tutorials and Resources|Tutorials and Resources]]</h3>
- <h3>[[History of this WSN|History of this WSN]]</h3>
+ <h3>[[History of this Sensor Kit|History of this Sensor Kit]]</h3>
