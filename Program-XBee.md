@@ -1,6 +1,8 @@
+- Before you start:
+  - Make sure to use an anti-static mat and an anti-static ground strap wrist band. XBees seem to be very sensitive to ESD.
 - Install X-CTU from [[digi.com|https://www.digi.com/products/xbee-rf-solutions/xctu-software/xctu]]
 - Plug XBee into the SparkFun XBee Explorer board
-- Connect SparkFun XBee Explorer USB board with USB cable to computer
+- Connect SparkFun XBee Explorer USB board with a USB cable to the computer
 - Click on «Add devices»
 
   [[https://github.com/architecture-building-systems/Wireless-Sensor-Network/blob/master/Miscellaneous/Images/instructions/screenshot_x-ctu_start.png| alt=X-CTU - Add devices| width=500px]]
@@ -29,7 +31,7 @@
   - Router nodes start from 80, e.g. 180, 181, 182, etc. the router nodes belong to the coordinator 100. The XBee profile for router node nr. 180 is named «Router_R180x.xml». XBee programmed as routers are used for the router nodes.
 
 # Debugging XBee network
-- Connect XBee module programmed as coordinator to the computer using the SparkFun Explorer USB board.
+- Connect the XBee module programmed as coordinator to the computer using the SparkFun Explorer USB board.
 - Open the XBee module in X-CTU (see above).
 - In the top right corner of the X-CTU window, click on the mesh network button.
 
