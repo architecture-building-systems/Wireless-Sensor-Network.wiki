@@ -1,4 +1,4 @@
-# What is A/S-WSN.
+# What is A/S-WSN?
 The A/S-WSN is a modular open-source sensor network (WSN) for research. The current version uses a combination of Arduino compatible microcontrollers and XBee radio modules. An overview of the WSN is given [here](https://github.com/architecture-building-systems/Wireless-Sensor-Network/wiki/The-Wireless-Sensor-Network). Even though we use the WSN for research in the domain of building energy assessments, we encourage you to use it in other domains as well. Due to the inherent modularity, modifications to the WSN should be simple, e.g., new sensor modules can be added, or the mode of communication can be altered by modifying the main modules. 
 
 # Instructions
