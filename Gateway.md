@@ -1,5 +1,5 @@
 # Gateway Feather FONA
-![Gateway](https://github.com/architecture-building-systems/Wireless-Sensor-Network/blob/master/Gateway/Images/Gateway_collage.jpg) 
+![Gateway](https://github.com/architecture-building-systems/Wireless-Sensor-Network/blob/master/Gateway/Gateway_Feather/Images/Gateway_collage.jpg) 
 A gateway includes the following parts: 
 * [Adafruit Feather 32u4 FONA](https://learn.adafruit.com/adafruit-feather-32u4-fona)
 * Cellular Antenna
