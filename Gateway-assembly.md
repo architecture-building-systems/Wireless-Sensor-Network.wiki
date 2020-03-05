@@ -9,11 +9,11 @@
 
 ### Gateway Mega
 - Plug Gateway Mega shield onto Arduino Mega
-- Plugin the following components into the Gateway Mega shield
+- Plugin the components below into the Gateway Mega shield. Make sure that the ground pins from the breakout boards are aligned with the ground pins from the gateway shield.
   - SparkFun RTC (incl. Battery)
   - SparkFun SD card reader (incl. SD-card)
   - SparkFun XBee Explorer Regulated (incl. XBee module)
-  - Adafruit FONA - Mini Cellular GSM Breakout (incl. SIM-card, antenna, battery)
+  - Adafruit FONA - Mini Cellular GSM Breakout (incl. SIM-card, antenna, battery; Make sure to connect the 5V pinhole to 5V on the gateway shield, see orange jumper cable)
 
  [[https://github.com/architecture-building-systems/Wireless-Sensor-Network/blob/master/Gateway/Gateway_Mega/Images/gateway_mega_2.jpg| alt=Gateway Mega - Add devices| width=500px]]
 
