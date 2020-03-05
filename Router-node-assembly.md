@@ -1,2 +1,3 @@
-- Solder power supply to SparkFun Xbee Explorer board
+- Solder the power supply cables to the SparkFun XBee Explorer board
 - Plug XBee into XBee Explorer board
+- Put assembly into the 3D-printed enclosure
