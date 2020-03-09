@@ -11,6 +11,8 @@ http://<span></span>www.[YOUR URL.COM]/export.export.php?node_id=[YOUR NODE ID]&
 **Measurement Units:** °C, % <br/>
 **Sensor Module Type:** 2 <br/>
 **Number of Values:** 2 <br/>
+**Campaign Name:** "Measurement Campaign Winter 18/19" <br/>
+**Campaign Description:** "Building 3" <br/>
 **Measurement Timestamps:** 1583780593, 1583780294, 1583779393 (UNIX Timestamps)<br/>
 **Measured Temperatures:** 21.7609, 21.8757, :21.7742 <br/>
 **Measured Humidities:** 51.0765, 50.7057, 48.9708 <br/>
@@ -21,6 +23,8 @@ http://<span></span>www.[YOUR URL.COM]/export.export.php?node_id=[YOUR NODE ID]&
 **Measurement Units:** W/m2 <br/>
 **Sensor Module Type:** 7 <br/>
 **Number of Values:** 1 <br/>
+**Campaign Name:** "Measurement Campaign Winter 18/19" <br/>
+**Campaign Description:** "Building 3" <br/>
 **Measurement Timestamps:** 1583780845, 1583780545, 1583780245 (UNIX Timestamps)<br/>
 **Measured Heat Flux:** 23.8, 27.5, 28.9 <br/>
 
@@ -43,7 +47,9 @@ http://<span></span>www.[YOUR URL.COM]/export.export.php?node_id=[YOUR NODE ID]&
                "relative humidity (indoor)"
             ],
             "sensorModuleType":2,
-            "number_of_values":2
+            "number_of_values":2,
+            "campaign_name":"Measurement Campaign Winter 18/19",
+            "campaign_description":"Building 3"
          }
       ],
       [
@@ -89,7 +95,9 @@ http://<span></span>www.[YOUR URL.COM]/export.export.php?node_id=[YOUR NODE ID]&
                "heat flux"
             ],
             "sensorModuleType":7,
-            "number_of_values":1
+            "number_of_values":1,
+            "campaign_name":"Measurement Campaign Winter 18/19",
+            "campaign_description":"Building 3"
          }
       ],
       [
