@@ -8,8 +8,8 @@
  <h3>Web Server</h3>
   <ul>
     <li>[[Setup Web Server|Setup Web Server and MySQL Database]]</li>
-    <li>[[Online Visualisation|Online Visualisation]</li>
-    <li>[[Web API for Data Retrieval|Web API for Data Retrieval]</li>
+    <li>[[Online Visualisation|Online Visualisation]]</li>
+    <li>[[Web API for Data Retrieval|Web API for Data Retrieval]]</li>
   </ul>
  <h3> Hardware Assembly </h3>
   <ul>
