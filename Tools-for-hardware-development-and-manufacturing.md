@@ -14,8 +14,9 @@ The following tables lists most of the tools we use. It is meant as a documentat
 | Solder paste      |$42.95       | https://www.digikey.ch/short/jb8z59|
 | Ethanol | | |
 
-| Container         | Price       | Source  |
-| :---------------- | :---------- | :------ |
-| Storage container | $3.95     | https://www.adafruit.com/product/431 |
-| Storage container | $2.95     | https://www.adafruit.com/product/433 |
-| Storage container | CHF 8.95  | https://www.utzgroup.ch/stacking-container-rako-300-200-117-mm-3988/ |
+| Container                | Price    | Source  |
+| :----------------------- | :------- | :------ |
+| Storage container        | $3.95    | https://www.adafruit.com/product/431 |
+| Storage container        | $2.95    | https://www.adafruit.com/product/433 |
+| Storage container        | CHF 8.95 | https://www.utzgroup.ch/stacking-container-rako-300-200-117-mm-3988/ |
+| Battery storage container|CHF 139   |http://willimann-gmbh.ch/Produkte.htm|
