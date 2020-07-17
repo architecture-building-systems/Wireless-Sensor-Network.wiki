@@ -32,6 +32,14 @@ We recommend using a web hosting service. However, for testing purposes, a web s
   - Re-type your password
   - Check the «Data» in the «Privileges» section.
   - On the very bottom, click on «Go»
+- Prime database
+  - Before you are able to receive data and log it into the database, the «wsn_sensor_module_type» table needs to be populated. A sample table is available under «Web\_Server\MySQL\database\wsn_sensor_module_type_data.sql». Alternatively, you can create your own sensor module type definitions.
+  - Within the phpMyAdmin interface, the above sql-file can imported:
+  - Go to the phpMyAdmin interface
+  - Select the «wsn_sensor_module_type» table
+  - Go to the «Import» tab 
+  - Under «File to import» select the file «Web\_Server\MySQL\database\wsn_sensor_module_type_data.sql» from the repository and click «Go» at the bottom
+
 ## Setup server-side scripts
 - Install PHP scripts
   - Create a new folder called &quot;wsn&quot; in the directory &quot;C:\xampp\htdocs&quot;
