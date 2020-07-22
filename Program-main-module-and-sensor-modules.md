@@ -24,6 +24,10 @@ The following instructions apply to the main module and to the sensor module. Th
 - Open the Arduino file you want to load onto the main module
 
   [[https://github.com/architecture-building-systems/Wireless-Sensor-Network/blob/master/Miscellaneous/Images/instructions/arduino_ide_open_sketch.png| alt=Open sketch| width=300px]]
+- Verify the sketch. Proceed to the next step if no error messages appear. Otherwise, install the missing libraries.
+
+  [[https://github.com/architecture-building-systems/Wireless-Sensor-Network/blob/master/Miscellaneous/Images/instructions/arduino_ide_verify_sketch.png| alt=Open sketch| width=300px]]
+
 - Go to «Sketch» -> «Upload Using Programmer»
 
   [[https://github.com/architecture-building-systems/Wireless-Sensor-Network/blob/master/Miscellaneous/Images/instructions/arduino_ide_upload_sketch_to_atmega328p_with_programmer.png| alt=Open sketch| width=300px]]
