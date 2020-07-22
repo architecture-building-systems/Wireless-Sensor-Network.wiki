@@ -1,5 +1,6 @@
 - Before you start:
   - Make sure to use an anti-static mat and an anti-static ground strap wrist band. XBees seem to be very sensitive to ESD.
+  - This guide is based on XCTU 6.3.1.
 - Install X-CTU from [[digi.com|https://www.digi.com/products/xbee-rf-solutions/xctu-software/xctu]]
 - Plug XBee into the SparkFun XBee Explorer board
 - Connect SparkFun XBee Explorer USB board with a USB cable to the computer
