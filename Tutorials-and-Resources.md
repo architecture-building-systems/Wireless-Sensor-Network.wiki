@@ -21,6 +21,7 @@ The development, manufacturing and operation of the wireless sensor network requ
 
 ### Arduino
 * [Arduino](https://www.arduino.cc/)
+* [How to install Arduino libraries](https://www.arduino.cc/en/guide/libraries)
 * [Sparkfun](http://sfe.io/t50)
 * [Adafruit](https://learn.adafruit.com/lesson-0-getting-started)
 
